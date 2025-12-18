@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp_server_topsolid"
+version = "0.1.0"
+description = "MCP Server tools for TopSolid based on FastMCP"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name="Anne-Francoise STUYK", email="anne-francoise.stuyk@topsolid.com" }
+]
+
+dependencies = [
+  "fastmcp",
+  "fastapi",
+  "pythonnet",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
