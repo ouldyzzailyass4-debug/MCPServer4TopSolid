@@ -3,7 +3,7 @@ import sys
 import os
 import clr
 
-TOPSOLID_PATH = r"C:\Program Files\TOPSOLID\TopSolid 7.19\bin"
+TOPSOLID_PATH = r"C:\Program Files\TOPSOLID\TopSolid 7.18\bin"
 
 def load_dlls() -> None:
     """
